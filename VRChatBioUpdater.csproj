@@ -21,7 +21,7 @@
 
   <ItemGroup>
     <PackageReference Include="Humanizer.Core" Version="3.0.10" />
-    <PackageReference Include="JsonSubTypes" Version="2.0.1" />
+    <PackageReference Include="JsonSubTypes" Version="2.2.0" />
     <PackageReference Include="Microsoft.Bcl.TimeProvider" Version="9.0.6" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="Polly" Version="8.6.1" />
